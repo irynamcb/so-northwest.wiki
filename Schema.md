@@ -63,7 +63,7 @@
 | `body`       	| text      	| not null                       	|
 | `created_at` 	| datetime  	| not null                       	|
 | `product_id`  | integer   	| not null, indexed, foreign key 	|
-| `star`        | integer   	| not null	|
+| `star`        | integer   	| not null	                        |
 
 * `author_id` references `users`
 * `product_id` references `products`
