@@ -15,5 +15,6 @@
 ### **4. Purchasing**
   * Users can purchase products they like
   * Users can have a shopping cart
+  * Users can have a purchase history
 
 ### **5. Production README**
