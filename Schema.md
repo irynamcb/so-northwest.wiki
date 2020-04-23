@@ -47,8 +47,6 @@
 | `count`  	| integer  	| not null                              |
 | `color`       | string      	| not null                       	|
 
-* `product_id` references `products`
-
 ## `tags`
 
 | column name 	| data type 	| details                        	|
