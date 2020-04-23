@@ -34,7 +34,6 @@
 | `id`          | integer   	| not null, primary key          	|
 | `product_id`  | integer   	| not null, foreign key	                |
 | `size`        | string      	| not null                       	|
-| `count`  	| integer  	| not null                              |
 | `color_id`  	| integer  	| not null                              |
 
 * `product_id` references `products`
@@ -45,7 +44,7 @@
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | `id`          | integer   	| not null, primary key          	|
-| `product_id`  | integer   	| not null, foreign key	                |
+| `count`  	| integer  	| not null                              |
 | `color`       | string      	| not null                       	|
 
 * `product_id` references `products`
