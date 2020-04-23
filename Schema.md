@@ -51,6 +51,13 @@
 
 * `product_id` references `products`
 
+## `tags`
+
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| `id`          | integer   	| not null, primary key          	|
+| `tag`         | string      	| not null                       	|
+
 ## `reviews`
 
 | column name 	| data type 	| details                        	|
