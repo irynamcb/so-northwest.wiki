@@ -26,7 +26,6 @@
 | `description` | text      	| not null                       	|
 | `details`  	| string  	| not null                              |
 | `created_at`  | datetime      | not null                       	|
-| `count`  	| integer  	| not null                              |
 
 ## `sizes`
 
