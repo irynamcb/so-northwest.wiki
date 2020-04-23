@@ -24,10 +24,32 @@
 | `id`          | integer   	| not null, primary key          	|
 | `price`  	| integer   	| not null	                        |
 | `description` | text      	| not null                       	|
-| `size`        | string  	|                       	        |
 | `details`  	| string  	| not null                              |
-| `color`  	| string   	| not null, indexed, foreign key 	|
 | `created_at`  | datetime      | not null                       	|
+| `count`  	| integer  	| not null                              |
+
+## `sizes`
+
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| `id`          | integer   	| not null, primary key          	|
+| `product_id`  | integer   	| not null, foreign key	                |
+| `size`        | string      	| not null                       	|
+| `count`  	| integer  	| not null                              |
+| `color_id`  	| integer  	| not null                              |
+
+* `product_id` references `products`
+* `color_id` references `colors`
+
+## `colors`
+
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| `id`          | integer   	| not null, primary key          	|
+| `product_id`  | integer   	| not null, foreign key	                |
+| `color`       | string      	| not null                       	|
+
+* `product_id` references `products`
 
 ## `reviews`
 
