@@ -6,7 +6,7 @@
 
 ### **2. Products**
   * Website has different products organized by different categories
-  * Each product has show page with product details and purchase options
+  * Each product has a show page with product details and purchase options
   * Each product has a picture associated with it
 
 ### **3. Reviews**
