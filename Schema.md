@@ -34,10 +34,8 @@
 | `id`          | integer   	| not null, primary key          	|
 | `product_id`  | integer   	| not null, foreign key	                |
 | `size`        | string      	| not null                       	|
-| `color_id`  	| integer  	| not null                              |
 
 * `product_id` references `products`
-* `color_id` references `colors`
 
 ## `colors`
 
@@ -46,6 +44,9 @@
 | `id`          | integer   	| not null, primary key          	|
 | `count`  	| integer  	| not null                              |
 | `color`       | string      	| not null                       	|
+| `size_id`     | integer      	| not null, foreign key                 |
+
+* `size_id` references `sizes`
 
 ## `tags`
 
