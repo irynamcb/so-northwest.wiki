@@ -74,13 +74,25 @@
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | `id`         	| integer   	| not null, primary key          	|
+| `sku_id`      | integer   	| not null, indexed, foreign key 	|
+| `user_id` 	| integer       | not null, indexed, foreign key        |
+| `count` 	| integer	| not null                       	|
+
+* `sku_id` references `sku`
+* `user_id` references `users`
+* `count` references the amount of items in the user's cart
+
+## `sku`
+
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| `id`         	| integer   	| not null, primary key          	|
 | `product_id`  | integer   	| not null, indexed, foreign key 	|
 | `color_id`    | integer    	| not null, indexed, foreign key        |
 | `size_id` 	| integer       | not null, indexed, foreign key        |
-| `user_id` 	| integer       | not null, indexed, foreign key        |
 | `count` 	| integer	| not null                       	|
 
 * `product_id` references `products`
 * `color_id` references `colors`
 * `size_id` references `sizes`
-* `user_id` references `users`
+* `count` references count of inventory
